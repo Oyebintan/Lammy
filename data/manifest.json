@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:02:51.425Z",
+  "generatedAt": "2026-12-24T11:09:34.303Z",
   "owner": "Oyebintan",
   "projects": [
     {
@@ -357,6 +357,61 @@
       "shippedAt": "2026-06-28T08:41:33Z"
     },
     {
+      "slug": "gigglesknit",
+      "name": "GigglesKnit",
+      "tagline": "",
+      "repos": [
+        {
+          "owner": "Oyebintan",
+          "name": "GigglesKnit",
+          "url": "https://github.com/Oyebintan/GigglesKnit",
+          "defaultBranch": "main",
+          "createdAt": "2026-12-24T10:32:43Z",
+          "pushedAt": "2026-12-24T11:05:39Z",
+          "languages": {
+            "Astro": 43689,
+            "TypeScript": 15410,
+            "CSS": 12694,
+            "JavaScript": 7623
+          },
+          "stars": 0,
+          "topics": [],
+          "license": null
+        }
+      ],
+      "primaryRepo": {
+        "owner": "Oyebintan",
+        "name": "GigglesKnit",
+        "url": "https://github.com/Oyebintan/GigglesKnit",
+        "defaultBranch": "main",
+        "createdAt": "2026-12-24T10:32:43Z",
+        "pushedAt": "2026-12-24T11:05:39Z",
+        "languages": {
+          "Astro": 43689,
+          "TypeScript": 15410,
+          "CSS": 12694,
+          "JavaScript": 7623
+        },
+        "stars": 0,
+        "topics": [],
+        "license": null
+      },
+      "liveUrl": "https://oyebintan.github.io/GigglesKnit",
+      "liveUrlEvidence": {
+        "type": "repo-metadata",
+        "repo": "GigglesKnit",
+        "field": "github-pages",
+        "value": "https://oyebintan.github.io/GigglesKnit/",
+        "url": "https://github.com/Oyebintan/GigglesKnit"
+      },
+      "status": "live",
+      "featured": false,
+      "order": 99,
+      "accent": "sky",
+      "startedAt": "2026-12-24T10:32:43Z",
+      "shippedAt": "2026-12-24T10:32:43Z"
+    },
+    {
       "slug": "teni-birthday",
       "name": "Teni-Birthday",
       "tagline": "Birthday website for a friend ",
@@ -458,6 +513,17 @@
     }
   ],
   "shipLog": [
+    {
+      "id": "gigglesknit:repo_created:2026-12-24T10:32:43Z",
+      "slug": "gigglesknit",
+      "projectName": "GigglesKnit",
+      "accent": "sky",
+      "kind": "repo_created",
+      "title": "GigglesKnit started",
+      "body": null,
+      "date": "2026-12-24T10:32:43Z",
+      "url": "https://github.com/Oyebintan/GigglesKnit"
+    },
     {
       "id": "teni-birthday:merge:5ca9869983aa54fa17ad1a3d40c4c35c640a743d",
       "slug": "teni-birthday",
@@ -1140,62 +1206,95 @@
     }
   ],
   "activity": {
-    "generatedAt": "2026-12-23T11:02:51.425Z",
+    "generatedAt": "2026-12-24T11:09:34.303Z",
     "totals": {
-      "repositories": 15,
-      "projectsShipped": 8,
-      "deployments": 7,
-      "technologies": 9,
-      "commitsTracked": 277
+      "repositories": 17,
+      "projectsShipped": 9,
+      "deployments": 8,
+      "technologies": 10,
+      "commitsTracked": 281
     },
     "languages": [
       {
         "name": "TypeScript",
-        "bytes": 1441353,
-        "share": 0.6870151616330464
+        "bytes": 1456763,
+        "share": 0.669035077929778
       },
       {
         "name": "JavaScript",
-        "bytes": 212354,
-        "share": 0.10121768757093089
+        "bytes": 219977,
+        "share": 0.10102695451336888
       },
       {
         "name": "CSS",
-        "bytes": 165953,
-        "share": 0.07910083589411404
+        "bytes": 178647,
+        "share": 0.08204567906167376
       },
       {
         "name": "HTML",
         "bytes": 116343,
-        "share": 0.05545442715967117
+        "share": 0.0534318540981506
       },
       {
         "name": "Python",
         "bytes": 83182,
-        "share": 0.039648368702850774
+        "share": 0.03820228537679416
       },
       {
         "name": "Kotlin",
         "bytes": 75304,
-        "share": 0.03589335140775017
+        "share": 0.03458422372645654
+      },
+      {
+        "name": "Astro",
+        "bytes": 43689,
+        "share": 0.020064673196445868
       },
       {
         "name": "PLpgSQL",
         "bytes": 3116,
-        "share": 0.001485228978361701
+        "share": 0.0014310586573308
       },
       {
         "name": "Dockerfile",
         "bytes": 359,
-        "share": 0.00017111591888056824
+        "share": 0.0001648748581456217
       },
       {
         "name": "Procfile",
         "bytes": 29,
-        "share": 0.000013822734394252031
+        "share": 0.000013318581855774456
       }
     ],
     "recentCommits": [
+      {
+        "repo": "GigglesKnit",
+        "sha": "bbf20ff1b49751333bde8eabf42a1d1cf6523136",
+        "message": "Refresh studio campaign and add persistent light and dark themes",
+        "date": "2026-12-24T11:05:13Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/bbf20ff1b49751333bde8eabf42a1d1cf6523136"
+      },
+      {
+        "repo": "GigglesKnit",
+        "sha": "b4285f054c623fe95641df1359d361890c951d58",
+        "message": "Keep Google Search Console verification on GitHub Pages",
+        "date": "2026-12-24T11:02:07Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/b4285f054c623fe95641df1359d361890c951d58"
+      },
+      {
+        "repo": "GigglesKnit",
+        "sha": "e0ecd11d5fdc201877deb0b18ea088b1349cbf30",
+        "message": "Support GitHub Pages project URLs and document tested releases",
+        "date": "2026-12-24T10:51:18Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/e0ecd11d5fdc201877deb0b18ea088b1349cbf30"
+      },
+      {
+        "repo": "GigglesKnit",
+        "sha": "9e8533ef1a260ce20cd55d2e0e836e6ec960fe6c",
+        "message": "Build GiggleKnit storefront with made-to-order catalog, WhatsApp checkout and product SEO",
+        "date": "2026-12-24T10:44:23Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/9e8533ef1a260ce20cd55d2e0e836e6ec960fe6c"
+      },
       {
         "repo": "Teni-Birthday",
         "sha": "3c3cd86b18f428c58b23869e4ab2f44bdd7849d4",
@@ -1251,37 +1350,10 @@
         "message": "Added background music and enhance its responsiveness",
         "date": "2026-11-27T10:49:05Z",
         "url": "https://github.com/Oyebintan/Teni-Birthday/commit/2fd4649d2b2c21d534d6ee118df3b5cf8f359571"
-      },
-      {
-        "repo": "Teni-Birthday",
-        "sha": "048ca10d2699584470de8ba5cb320826b04262c4",
-        "message": "Tuned the illustrations transitions",
-        "date": "2026-11-27T05:49:49Z",
-        "url": "https://github.com/Oyebintan/Teni-Birthday/commit/048ca10d2699584470de8ba5cb320826b04262c4"
-      },
-      {
-        "repo": "Teni-Birthday",
-        "sha": "0633c884c3f9e37862f09d58e25dbde052dfe3dd",
-        "message": "updated README.MD",
-        "date": "2026-11-26T22:10:50Z",
-        "url": "https://github.com/Oyebintan/Teni-Birthday/commit/0633c884c3f9e37862f09d58e25dbde052dfe3dd"
-      },
-      {
-        "repo": "Teni-Birthday",
-        "sha": "7e99610f1705972b382be66754bc1a0e9a87704d",
-        "message": "Changes made to how the pages load",
-        "date": "2026-11-26T19:31:16Z",
-        "url": "https://github.com/Oyebintan/Teni-Birthday/commit/7e99610f1705972b382be66754bc1a0e9a87704d"
-      },
-      {
-        "repo": "Teni-Birthday",
-        "sha": "5ca9869983aa54fa17ad1a3d40c4c35c640a743d",
-        "message": "texts updated",
-        "date": "2026-11-26T18:57:15Z",
-        "url": "https://github.com/Oyebintan/Teni-Birthday/commit/5ca9869983aa54fa17ad1a3d40c4c35c640a743d"
       }
     ],
     "contributions": {
+      "2026-12-24": 4,
       "2026-11-28": 5,
       "2026-11-27": 4,
       "2026-11-26": 8,
