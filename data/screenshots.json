@@ -7,7 +7,7 @@
     ],
     "aspectRatio": 1.6,
     "capturedAt": "2026-07-30T21:24:45.500Z",
-    "lastCheckedAt": "2026-12-24T11:09:39.942Z",
+    "lastCheckedAt": "2026-12-25T11:14:03.773Z",
     "status": "ok",
     "phash": "20060004381c7e1c3f1c30c00400301c7a1800003ff8381c3e1c0000fde3f7ff",
     "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZwC+SCHw5evHdrCogAD+741I+8ginTJp8RJiwQiWVXdFw0+yt783K+hy7O4Go3m2jZ1rSLAAAA=="
@@ -20,7 +20,7 @@
     ],
     "aspectRatio": 1.6,
     "capturedAt": "2026-11-26T13:21:21.001Z",
-    "lastCheckedAt": "2026-12-24T11:09:45.536Z",
+    "lastCheckedAt": "2026-12-25T11:14:08.509Z",
     "status": "ok",
     "phash": "ff9df81ff997fb9c33ce07ee07e003c0034007c0030000000000092008000800",
     "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQBACdASoUAA0APu1iqU2ppaOiMAgBMB2JZwC2yCHw9KETOEJTCOgYAAD+7pd3xF/V2tB7Zdno9L3/u+Bj1ZHLlicAAA=="
@@ -33,7 +33,7 @@
     ],
     "aspectRatio": 1.6,
     "capturedAt": "2026-08-02T06:26:11.159Z",
-    "lastCheckedAt": "2026-12-24T11:09:49.819Z",
+    "lastCheckedAt": "2026-12-25T11:14:12.093Z",
     "status": "ok",
     "phash": "000c000041fe78fe38fe00fe00fe703c00ff00ff00bf001b0000000000000000",
     "blurDataURL": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADQAwCdASoUAA0APu1kqk4ppaQiMAgBMB2JQBdkBshggBJzGdjXtmAA/u9n+NQ2Yga30hcBwQEFiduM3C+wuNmnGEGQS6jBZ2RrfiiJx625EbBLW4P0yX/vmNes5AQmK8UqLkfrbFxVwfQ1rIYXFTvWGnG14hoEqDdEbwgIi0wWZtHQAAA="
@@ -46,7 +46,7 @@
     ],
     "aspectRatio": 1.6,
     "capturedAt": "2026-09-13T08:36:27.649Z",
-    "lastCheckedAt": "2026-12-24T11:09:52.051Z",
+    "lastCheckedAt": "2026-12-25T11:14:14.149Z",
     "status": "ok",
     "phash": "07e11ff81ff0306c3e6c007c3f707f4036002000000000000000000000000000",
     "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JZ2kfTsyVBAAA/vBXTQxSsxA3F5jhav9qYuYW9NR2qje71+AAAA=="
@@ -72,7 +72,7 @@
     ],
     "aspectRatio": 1.6,
     "capturedAt": "2026-07-30T21:55:16.521Z",
-    "lastCheckedAt": "2026-12-24T11:09:55.020Z",
+    "lastCheckedAt": "2026-12-25T11:14:16.784Z",
     "status": "ok",
     "phash": "00000000000000000000000007e007e001800180018000000000000000000000",
     "blurDataURL": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAgCdASoUAA0APu1iqU2ppaOiMAgBMB2JaQAAeyAA/vEPSatWpMY6vNzR6daAAAA="
@@ -94,7 +94,7 @@
     ],
     "aspectRatio": 1.6,
     "capturedAt": "2026-11-28T12:33:26.270Z",
-    "lastCheckedAt": "2026-12-24T11:10:17.603Z",
+    "lastCheckedAt": "2026-12-25T11:14:39.728Z",
     "status": "ok",
     "phash": "fffffffffffffdfff1ffe19fc087e08ff4fff0fff08cf888f878fef038703ff0",
     "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JQBhQBDwvN3uEuaZnbQAA/vHcMuJJszyBg4YulAt/T3K12+UB7xM4vI+NIHRwDXF9ymorwMpTRbzW8m3ok/tL4AA="
@@ -106,10 +106,19 @@
       720
     ],
     "aspectRatio": 1.6,
-    "capturedAt": "2026-12-24T11:09:59.159Z",
-    "lastCheckedAt": "2026-12-24T11:09:59.159Z",
+    "capturedAt": "2026-12-25T11:14:21.800Z",
+    "lastCheckedAt": "2026-12-25T11:14:21.800Z",
     "status": "ok",
-    "phash": "0000000000ff01ff3fff07ff09ff01ff019f21fd01ff019f000000007ffe7ffe",
-    "blurDataURL": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JQBWCP/wHdrOgh1/l698gAP7p4Wj05Uk8ebpo4c3MQUVKNqTxQjW+lyUi0oI1n9+gGP6adyl8fpyin6uirQ8g6CoewTRinpemjMeLW3yds8q8Ly8427j4Qfkbz02pf6DyvB3VxIykbcRllTFDKm+B0bJFYAAA"
+    "phash": "fffffffffe208230fe10f600fe00fe008e00fe00fe00ff01ffffffffdf9f8b11",
+    "blurDataURL": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAQBACdASoUAA0APu1iqU2ppaOiMAgBMB2JQBOmUABsfm7Q/YX7Nnb0AAD+6yWkU5BpRH/0GEJi3P3CPR2RenRGQiy+4Yysgt/aMf7lniL4P9L8ulz8z0BzdfBEAjVLtOvzkNJu/6QFsHs4O0pWJqsk5bzLTNFNP97XVXYnYSnxWDjklzXXGCsAAAA="
+  },
+  "forma": {
+    "base": null,
+    "widths": [],
+    "aspectRatio": 1.6,
+    "capturedAt": null,
+    "status": "never-attempted",
+    "phash": null,
+    "blurDataURL": null
   }
 }

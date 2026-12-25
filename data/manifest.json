@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:09:34.303Z",
+  "generatedAt": "2026-12-25T11:13:58.735Z",
   "owner": "Oyebintan",
   "projects": [
     {
@@ -357,6 +357,55 @@
       "shippedAt": "2026-06-28T08:41:33Z"
     },
     {
+      "slug": "forma",
+      "name": "Forma",
+      "tagline": "",
+      "repos": [
+        {
+          "owner": "Oyebintan",
+          "name": "Forma",
+          "url": "https://github.com/Oyebintan/Forma",
+          "defaultBranch": "main",
+          "createdAt": "2026-12-24T23:36:17Z",
+          "pushedAt": "2026-12-24T23:59:45Z",
+          "languages": {
+            "TypeScript": 147461,
+            "CSS": 23625,
+            "JavaScript": 9604,
+            "Batchfile": 447
+          },
+          "stars": 0,
+          "topics": [],
+          "license": null
+        }
+      ],
+      "primaryRepo": {
+        "owner": "Oyebintan",
+        "name": "Forma",
+        "url": "https://github.com/Oyebintan/Forma",
+        "defaultBranch": "main",
+        "createdAt": "2026-12-24T23:36:17Z",
+        "pushedAt": "2026-12-24T23:59:45Z",
+        "languages": {
+          "TypeScript": 147461,
+          "CSS": 23625,
+          "JavaScript": 9604,
+          "Batchfile": 447
+        },
+        "stars": 0,
+        "topics": [],
+        "license": null
+      },
+      "liveUrl": null,
+      "liveUrlEvidence": null,
+      "status": "shipped",
+      "featured": false,
+      "order": 99,
+      "accent": "sky",
+      "startedAt": "2026-12-24T23:36:17Z",
+      "shippedAt": null
+    },
+    {
       "slug": "gigglesknit",
       "name": "GigglesKnit",
       "tagline": "",
@@ -367,12 +416,15 @@
           "url": "https://github.com/Oyebintan/GigglesKnit",
           "defaultBranch": "main",
           "createdAt": "2026-12-24T10:32:43Z",
-          "pushedAt": "2026-12-24T11:05:39Z",
+          "pushedAt": "2026-12-25T08:56:31Z",
           "languages": {
-            "Astro": 43689,
-            "TypeScript": 15410,
-            "CSS": 12694,
-            "JavaScript": 7623
+            "Astro": 78048,
+            "JavaScript": 37380,
+            "CSS": 31956,
+            "TypeScript": 29283,
+            "HTML": 14290,
+            "PLpgSQL": 2918,
+            "Shell": 716
           },
           "stars": 0,
           "topics": [],
@@ -385,12 +437,15 @@
         "url": "https://github.com/Oyebintan/GigglesKnit",
         "defaultBranch": "main",
         "createdAt": "2026-12-24T10:32:43Z",
-        "pushedAt": "2026-12-24T11:05:39Z",
+        "pushedAt": "2026-12-25T08:56:31Z",
         "languages": {
-          "Astro": 43689,
-          "TypeScript": 15410,
-          "CSS": 12694,
-          "JavaScript": 7623
+          "Astro": 78048,
+          "JavaScript": 37380,
+          "CSS": 31956,
+          "TypeScript": 29283,
+          "HTML": 14290,
+          "PLpgSQL": 2918,
+          "Shell": 716
         },
         "stars": 0,
         "topics": [],
@@ -513,6 +568,47 @@
     }
   ],
   "shipLog": [
+    {
+      "id": "forma:repo_created:2026-12-24T23:36:17Z",
+      "slug": "forma",
+      "projectName": "Forma",
+      "accent": "sky",
+      "kind": "repo_created",
+      "title": "Forma started",
+      "body": null,
+      "date": "2026-12-24T23:36:17Z",
+      "url": "https://github.com/Oyebintan/Forma"
+    },
+    {
+      "id": "gigglesknit:merge:f8b27d95ce3d932934dff9f5bb503e2e3bce987c",
+      "slug": "gigglesknit",
+      "projectName": "GigglesKnit",
+      "accent": "sky",
+      "kind": "merge",
+      "title": "Merge latest public help cleanup and use the search close control in live catalogue tests",
+      "body": null,
+      "date": "2026-12-24T15:24:06Z",
+      "commit": {
+        "sha": "f8b27d95ce3d932934dff9f5bb503e2e3bce987c",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/f8b27d95ce3d932934dff9f5bb503e2e3bce987c"
+      },
+      "url": "https://github.com/Oyebintan/GigglesKnit/commit/f8b27d95ce3d932934dff9f5bb503e2e3bce987c"
+    },
+    {
+      "id": "gigglesknit:merge:6e25fd0f598405a07745967a842ed98e51f37000",
+      "slug": "gigglesknit",
+      "projectName": "GigglesKnit",
+      "accent": "sky",
+      "kind": "merge",
+      "title": "Merge live catalogue updates with responsive shopping and add Instagram alongside WhatsApp",
+      "body": null,
+      "date": "2026-12-24T15:22:56Z",
+      "commit": {
+        "sha": "6e25fd0f598405a07745967a842ed98e51f37000",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/6e25fd0f598405a07745967a842ed98e51f37000"
+      },
+      "url": "https://github.com/Oyebintan/GigglesKnit/commit/6e25fd0f598405a07745967a842ed98e51f37000"
+    },
     {
       "id": "gigglesknit:repo_created:2026-12-24T10:32:43Z",
       "slug": "gigglesknit",
@@ -1206,154 +1302,165 @@
     }
   ],
   "activity": {
-    "generatedAt": "2026-12-24T11:09:34.303Z",
+    "generatedAt": "2026-12-25T11:13:58.735Z",
     "totals": {
-      "repositories": 17,
-      "projectsShipped": 9,
+      "repositories": 18,
+      "projectsShipped": 10,
       "deployments": 8,
-      "technologies": 10,
-      "commitsTracked": 281
+      "technologies": 12,
+      "commitsTracked": 307
     },
     "languages": [
       {
         "name": "TypeScript",
-        "bytes": 1456763,
-        "share": 0.669035077929778
+        "bytes": 1618097,
+        "share": 0.6541145909340625
       },
       {
         "name": "JavaScript",
-        "bytes": 219977,
-        "share": 0.10102695451336888
+        "bytes": 259338,
+        "share": 0.10483720678281827
       },
       {
         "name": "CSS",
-        "bytes": 178647,
-        "share": 0.08204567906167376
+        "bytes": 221534,
+        "share": 0.08955496598039957
       },
       {
         "name": "HTML",
-        "bytes": 116343,
-        "share": 0.0534318540981506
+        "bytes": 130633,
+        "share": 0.0528082997233722
       },
       {
         "name": "Python",
         "bytes": 83182,
-        "share": 0.03820228537679416
+        "share": 0.03362626585617376
+      },
+      {
+        "name": "Astro",
+        "bytes": 78048,
+        "share": 0.031550849913955535
       },
       {
         "name": "Kotlin",
         "bytes": 75304,
-        "share": 0.03458422372645654
-      },
-      {
-        "name": "Astro",
-        "bytes": 43689,
-        "share": 0.020064673196445868
+        "share": 0.03044158981550466
       },
       {
         "name": "PLpgSQL",
-        "bytes": 3116,
-        "share": 0.0014310586573308
+        "bytes": 6034,
+        "share": 0.002439240318532284
+      },
+      {
+        "name": "Shell",
+        "bytes": 716,
+        "share": 0.0002894425038231878
+      },
+      {
+        "name": "Batchfile",
+        "bytes": 447,
+        "share": 0.0001806994402359846
       },
       {
         "name": "Dockerfile",
         "bytes": 359,
-        "share": 0.0001648748581456217
+        "share": 0.00014512550121860955
       },
       {
         "name": "Procfile",
         "bytes": 29,
-        "share": 0.000013318581855774456
+        "share": 0.000011723229903453138
       }
     ],
     "recentCommits": [
       {
         "repo": "GigglesKnit",
-        "sha": "bbf20ff1b49751333bde8eabf42a1d1cf6523136",
-        "message": "Refresh studio campaign and add persistent light and dark themes",
-        "date": "2026-12-24T11:05:13Z",
-        "url": "https://github.com/Oyebintan/GigglesKnit/commit/bbf20ff1b49751333bde8eabf42a1d1cf6523136"
+        "sha": "d0384338effcbd34fac92ed445f8936bdd3f909f",
+        "message": "Let shoppers request real product back and side views",
+        "date": "2026-12-25T08:55:53Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/d0384338effcbd34fac92ed445f8936bdd3f909f"
       },
       {
         "repo": "GigglesKnit",
-        "sha": "b4285f054c623fe95641df1359d361890c951d58",
-        "message": "Keep Google Search Console verification on GitHub Pages",
-        "date": "2026-12-24T11:02:07Z",
-        "url": "https://github.com/Oyebintan/GigglesKnit/commit/b4285f054c623fe95641df1359d361890c951d58"
+        "sha": "afff958a34d26301c759b6e5c8735570de5bc0b2",
+        "message": "Render customer note symbol as SVG",
+        "date": "2026-12-25T08:51:11Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/afff958a34d26301c759b6e5c8735570de5bc0b2"
       },
       {
         "repo": "GigglesKnit",
-        "sha": "e0ecd11d5fdc201877deb0b18ea088b1349cbf30",
-        "message": "Support GitHub Pages project URLs and document tested releases",
-        "date": "2026-12-24T10:51:18Z",
-        "url": "https://github.com/Oyebintan/GigglesKnit/commit/e0ecd11d5fdc201877deb0b18ea088b1349cbf30"
+        "sha": "b8abb13b37c0c2bfc4d6758b7448b8cff03a06fb",
+        "message": "Put shopping and ordering ahead of customer notes",
+        "date": "2026-12-25T08:49:50Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/b8abb13b37c0c2bfc4d6758b7448b8cff03a06fb"
       },
       {
         "repo": "GigglesKnit",
-        "sha": "9e8533ef1a260ce20cd55d2e0e836e6ec960fe6c",
-        "message": "Build GiggleKnit storefront with made-to-order catalog, WhatsApp checkout and product SEO",
-        "date": "2026-12-24T10:44:23Z",
-        "url": "https://github.com/Oyebintan/GigglesKnit/commit/9e8533ef1a260ce20cd55d2e0e836e6ec960fe6c"
+        "sha": "2e6b049065f0cd5c01638fcfe682a7aa2455c6cb",
+        "message": "Compact customer notes and add space around message strip",
+        "date": "2026-12-25T08:47:43Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/2e6b049065f0cd5c01638fcfe682a7aa2455c6cb"
       },
       {
-        "repo": "Teni-Birthday",
-        "sha": "3c3cd86b18f428c58b23869e4ab2f44bdd7849d4",
-        "message": "Fix birthday music fade",
-        "date": "2026-11-28T07:21:19Z",
-        "url": "https://github.com/Oyebintan/Teni-Birthday/commit/3c3cd86b18f428c58b23869e4ab2f44bdd7849d4"
+        "repo": "GigglesKnit",
+        "sha": "9280c277d47462ccb0adeb7c4924a4c35d454489",
+        "message": "Refine review layout and floral message strip spacing",
+        "date": "2026-12-25T08:44:31Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/9280c277d47462ccb0adeb7c4924a4c35d454489"
       },
       {
-        "repo": "Teni-Birthday",
-        "sha": "c99d204b677f751a71b535adb5f6e57d0238b36a",
-        "message": "*",
-        "date": "2026-11-28T07:07:31Z",
-        "url": "https://github.com/Oyebintan/Teni-Birthday/commit/c99d204b677f751a71b535adb5f6e57d0238b36a"
+        "repo": "GigglesKnit",
+        "sha": "ea7fd0ed1ed27d2f6b570c5bdd746d05506ae1ef",
+        "message": "Refine mobile footer contact links and wordmark icon",
+        "date": "2026-12-25T08:41:16Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/ea7fd0ed1ed27d2f6b570c5bdd746d05506ae1ef"
       },
       {
-        "repo": "Teni-Birthday",
-        "sha": "26adcd3163a9977398f6a3235daabee5d3f2ef08",
-        "message": "*",
-        "date": "2026-11-28T07:02:08Z",
-        "url": "https://github.com/Oyebintan/Teni-Birthday/commit/26adcd3163a9977398f6a3235daabee5d3f2ef08"
+        "repo": "GigglesKnit",
+        "sha": "11478e801e675cc3c63c298925eabc9f45174c90",
+        "message": "Add customer notes and continuous brand message strip",
+        "date": "2026-12-25T08:37:42Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/11478e801e675cc3c63c298925eabc9f45174c90"
       },
       {
-        "repo": "Teni-Birthday",
-        "sha": "7c747dd684e908ee59de37b9e8629c7ab2643463",
-        "message": "Restored static illistration",
-        "date": "2026-11-28T04:03:53Z",
-        "url": "https://github.com/Oyebintan/Teni-Birthday/commit/7c747dd684e908ee59de37b9e8629c7ab2643463"
+        "repo": "GigglesKnit",
+        "sha": "642d8eba3bc355e44f489810368c5543ef430641",
+        "message": "Publish storefront changes to GitHub Pages on every push",
+        "date": "2026-12-25T08:32:15Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/642d8eba3bc355e44f489810368c5543ef430641"
       },
       {
-        "repo": "Teni-Birthday",
-        "sha": "fe4928003cddd5667d15bd713dc6fbe779b7d4c0",
-        "message": "making sure everyting works properly",
-        "date": "2026-11-28T03:53:33Z",
-        "url": "https://github.com/Oyebintan/Teni-Birthday/commit/fe4928003cddd5667d15bd713dc6fbe779b7d4c0"
+        "repo": "GigglesKnit",
+        "sha": "6b0869f0d80e002a7d4d68211c00bfdd67784757",
+        "message": "Simplify footer and highlight contact details",
+        "date": "2026-12-25T08:21:02Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/6b0869f0d80e002a7d4d68211c00bfdd67784757"
       },
       {
-        "repo": "Teni-Birthday",
-        "sha": "a209d81d4f03c87def51ce04598d69279daab673",
-        "message": "*",
-        "date": "2026-11-27T21:52:48Z",
-        "url": "https://github.com/Oyebintan/Teni-Birthday/commit/a209d81d4f03c87def51ce04598d69279daab673"
+        "repo": "GigglesKnit",
+        "sha": "040dcf8140aa5d031531c4889e1a3359bde19460",
+        "message": "Refine storefront and expand homepage shopping",
+        "date": "2026-12-25T08:18:46Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/040dcf8140aa5d031531c4889e1a3359bde19460"
       },
       {
-        "repo": "Teni-Birthday",
-        "sha": "05835cb2ca0cd3adb356969767e73808172f2222",
-        "message": "Fixed the illustrations motions that were not working",
-        "date": "2026-11-27T21:44:49Z",
-        "url": "https://github.com/Oyebintan/Teni-Birthday/commit/05835cb2ca0cd3adb356969767e73808172f2222"
+        "repo": "GigglesKnit",
+        "sha": "2c69427268c8a2668181caa825093a2be93c75f1",
+        "message": "Refine storefront UI and ordering experience",
+        "date": "2026-12-25T07:33:09Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/2c69427268c8a2668181caa825093a2be93c75f1"
       },
       {
-        "repo": "Teni-Birthday",
-        "sha": "2fd4649d2b2c21d534d6ee118df3b5cf8f359571",
-        "message": "Added background music and enhance its responsiveness",
-        "date": "2026-11-27T10:49:05Z",
-        "url": "https://github.com/Oyebintan/Teni-Birthday/commit/2fd4649d2b2c21d534d6ee118df3b5cf8f359571"
+        "repo": "Forma",
+        "sha": "48dabd56345a3e0783f7ed683aa4393dd38ce410",
+        "message": "Add coordinated illustration sets, ComfyUI workflows and production vector exports",
+        "date": "2026-12-24T23:59:33Z",
+        "url": "https://github.com/Oyebintan/Forma/commit/48dabd56345a3e0783f7ed683aa4393dd38ce410"
       }
     ],
     "contributions": {
-      "2026-12-24": 4,
+      "2026-12-25": 11,
+      "2026-12-24": 19,
       "2026-11-28": 5,
       "2026-11-27": 4,
       "2026-11-26": 8,
