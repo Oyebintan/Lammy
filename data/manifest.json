@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:13:58.735Z",
+  "generatedAt": "2026-12-26T10:43:08.826Z",
   "owner": "Oyebintan",
   "projects": [
     {
@@ -367,12 +367,14 @@
           "url": "https://github.com/Oyebintan/Forma",
           "defaultBranch": "main",
           "createdAt": "2026-12-24T23:36:17Z",
-          "pushedAt": "2026-12-24T23:59:45Z",
+          "pushedAt": "2026-12-25T12:23:12Z",
           "languages": {
-            "TypeScript": 147461,
-            "CSS": 23625,
-            "JavaScript": 9604,
-            "Batchfile": 447
+            "TypeScript": 231546,
+            "CSS": 29355,
+            "JavaScript": 26331,
+            "Python": 15614,
+            "Jupyter Notebook": 11976,
+            "Batchfile": 207
           },
           "stars": 0,
           "topics": [],
@@ -385,12 +387,14 @@
         "url": "https://github.com/Oyebintan/Forma",
         "defaultBranch": "main",
         "createdAt": "2026-12-24T23:36:17Z",
-        "pushedAt": "2026-12-24T23:59:45Z",
+        "pushedAt": "2026-12-25T12:23:12Z",
         "languages": {
-          "TypeScript": 147461,
-          "CSS": 23625,
-          "JavaScript": 9604,
-          "Batchfile": 447
+          "TypeScript": 231546,
+          "CSS": 29355,
+          "JavaScript": 26331,
+          "Python": 15614,
+          "Jupyter Notebook": 11976,
+          "Batchfile": 207
         },
         "stars": 0,
         "topics": [],
@@ -416,12 +420,12 @@
           "url": "https://github.com/Oyebintan/GigglesKnit",
           "defaultBranch": "main",
           "createdAt": "2026-12-24T10:32:43Z",
-          "pushedAt": "2026-12-25T08:56:31Z",
+          "pushedAt": "2026-12-25T19:55:55Z",
           "languages": {
-            "Astro": 78048,
-            "JavaScript": 37380,
-            "CSS": 31956,
-            "TypeScript": 29283,
+            "Astro": 98341,
+            "JavaScript": 86146,
+            "TypeScript": 35848,
+            "CSS": 34264,
             "HTML": 14290,
             "PLpgSQL": 2918,
             "Shell": 716
@@ -437,12 +441,12 @@
         "url": "https://github.com/Oyebintan/GigglesKnit",
         "defaultBranch": "main",
         "createdAt": "2026-12-24T10:32:43Z",
-        "pushedAt": "2026-12-25T08:56:31Z",
+        "pushedAt": "2026-12-25T19:55:55Z",
         "languages": {
-          "Astro": 78048,
-          "JavaScript": 37380,
-          "CSS": 31956,
-          "TypeScript": 29283,
+          "Astro": 98341,
+          "JavaScript": 86146,
+          "TypeScript": 35848,
+          "CSS": 34264,
           "HTML": 14290,
           "PLpgSQL": 2918,
           "Shell": 716
@@ -1302,77 +1306,145 @@
     }
   ],
   "activity": {
-    "generatedAt": "2026-12-25T11:13:58.735Z",
+    "generatedAt": "2026-12-26T10:43:08.826Z",
     "totals": {
       "repositories": 18,
       "projectsShipped": 10,
       "deployments": 8,
-      "technologies": 12,
-      "commitsTracked": 307
+      "technologies": 13,
+      "commitsTracked": 316
     },
     "languages": [
       {
         "name": "TypeScript",
-        "bytes": 1618097,
-        "share": 0.6541145909340625
+        "bytes": 1708747,
+        "share": 0.6362756907815732
       },
       {
         "name": "JavaScript",
-        "bytes": 259338,
-        "share": 0.10483720678281827
+        "bytes": 324831,
+        "share": 0.12095533681245334
       },
       {
         "name": "CSS",
-        "bytes": 221534,
-        "share": 0.08955496598039957
+        "bytes": 229572,
+        "share": 0.08548432441087377
       },
       {
         "name": "HTML",
         "bytes": 130633,
-        "share": 0.0528082997233722
+        "share": 0.048643012870758076
       },
       {
         "name": "Python",
-        "bytes": 83182,
-        "share": 0.03362626585617376
+        "bytes": 98796,
+        "share": 0.03678806350293888
       },
       {
         "name": "Astro",
-        "bytes": 78048,
-        "share": 0.031550849913955535
+        "bytes": 98341,
+        "share": 0.03661863793010357
       },
       {
         "name": "Kotlin",
         "bytes": 75304,
-        "share": 0.03044158981550466
+        "share": 0.028040490850088157
+      },
+      {
+        "name": "Jupyter Notebook",
+        "bytes": 11976,
+        "share": 0.00445943002258387
       },
       {
         "name": "PLpgSQL",
         "bytes": 6034,
-        "share": 0.002439240318532284
+        "share": 0.002246843750523637
       },
       {
         "name": "Shell",
         "bytes": 716,
-        "share": 0.0002894425038231878
-      },
-      {
-        "name": "Batchfile",
-        "bytes": 447,
-        "share": 0.0001806994402359846
+        "share": 0.0002666125497803984
       },
       {
         "name": "Dockerfile",
         "bytes": 359,
-        "share": 0.00014512550121860955
+        "share": 0.00013367863878654054
+      },
+      {
+        "name": "Batchfile",
+        "bytes": 207,
+        "share": 0.00007707932654265708
       },
       {
         "name": "Procfile",
         "bytes": 29,
-        "share": 0.000011723229903453138
+        "share": 0.000010798552993898818
       }
     ],
     "recentCommits": [
+      {
+        "repo": "GigglesKnit",
+        "sha": "8810e805c0a19b535786de4526ca7896d2dc5395",
+        "message": "Refine dark mode, mobile shopping and bag recovery",
+        "date": "2026-12-25T19:53:33Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/8810e805c0a19b535786de4526ca7896d2dc5395"
+      },
+      {
+        "repo": "GigglesKnit",
+        "sha": "62e7981fe93e8ebcb1d6d5e184f11565fd3ee18c",
+        "message": "Balance spacing in footer introduction",
+        "date": "2026-12-25T15:47:50Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/62e7981fe93e8ebcb1d6d5e184f11565fd3ee18c"
+      },
+      {
+        "repo": "Forma",
+        "sha": "25e4196c950319aba58df07ee4ed5412304ac261",
+        "message": "Recover exports in embedded previews, add high detail and automatic free GPU failover",
+        "date": "2026-12-25T12:23:06Z",
+        "url": "https://github.com/Oyebintan/Forma/commit/25e4196c950319aba58df07ee4ed5412304ac261"
+      },
+      {
+        "repo": "GigglesKnit",
+        "sha": "10dd6edf03693d7e0fb0b279f5b3f97467f1981d",
+        "message": "Fit the remaining 14 AR mannequins to their individual catalogue photos",
+        "date": "2026-12-25T12:21:34Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/10dd6edf03693d7e0fb0b279f5b3f97467f1981d"
+      },
+      {
+        "repo": "GigglesKnit",
+        "sha": "e94d21998fffdf4083151fdba6a9fe3375a52edf",
+        "message": "Match Ife lace and knit patterns to product photos, add comparison controls and publish the new beanies",
+        "date": "2026-12-25T12:09:34Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/e94d21998fffdf4083151fdba6a9fe3375a52edf"
+      },
+      {
+        "repo": "GigglesKnit",
+        "sha": "3f057db525ecb09543795a8b27055ef18ea50374",
+        "message": "Prepare three beanie designs and add direct custom order requests",
+        "date": "2026-12-25T12:04:29Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/3f057db525ecb09543795a8b27055ef18ea50374"
+      },
+      {
+        "repo": "Forma",
+        "sha": "2f810f7c158bb02e92fea0de500a505ba6315b76",
+        "message": "Generate custom prompts directly on ZeroGPU and trace editable SVGs in the browser",
+        "date": "2026-12-25T12:03:02Z",
+        "url": "https://github.com/Oyebintan/Forma/commit/2f810f7c158bb02e92fea0de500a505ba6315b76"
+      },
+      {
+        "repo": "GigglesKnit",
+        "sha": "e727b0ce2008e635b2207690b570f2d8311971a1",
+        "message": "Add 3D and AR mannequin previews, expanded hat sizes and individual fit notes for WhatsApp orders",
+        "date": "2026-12-25T11:59:51Z",
+        "url": "https://github.com/Oyebintan/GigglesKnit/commit/e727b0ce2008e635b2207690b570f2d8311971a1"
+      },
+      {
+        "repo": "Forma",
+        "sha": "8a99fc7cec9c87d317058af991836dae0a80f7a0",
+        "message": "Connect Forma with Colab and Kaggle notebooks, add layered AI imports and expand vector design tools",
+        "date": "2026-12-25T11:50:58Z",
+        "url": "https://github.com/Oyebintan/Forma/commit/8a99fc7cec9c87d317058af991836dae0a80f7a0"
+      },
       {
         "repo": "GigglesKnit",
         "sha": "d0384338effcbd34fac92ed445f8936bdd3f909f",
@@ -1393,73 +1465,10 @@
         "message": "Put shopping and ordering ahead of customer notes",
         "date": "2026-12-25T08:49:50Z",
         "url": "https://github.com/Oyebintan/GigglesKnit/commit/b8abb13b37c0c2bfc4d6758b7448b8cff03a06fb"
-      },
-      {
-        "repo": "GigglesKnit",
-        "sha": "2e6b049065f0cd5c01638fcfe682a7aa2455c6cb",
-        "message": "Compact customer notes and add space around message strip",
-        "date": "2026-12-25T08:47:43Z",
-        "url": "https://github.com/Oyebintan/GigglesKnit/commit/2e6b049065f0cd5c01638fcfe682a7aa2455c6cb"
-      },
-      {
-        "repo": "GigglesKnit",
-        "sha": "9280c277d47462ccb0adeb7c4924a4c35d454489",
-        "message": "Refine review layout and floral message strip spacing",
-        "date": "2026-12-25T08:44:31Z",
-        "url": "https://github.com/Oyebintan/GigglesKnit/commit/9280c277d47462ccb0adeb7c4924a4c35d454489"
-      },
-      {
-        "repo": "GigglesKnit",
-        "sha": "ea7fd0ed1ed27d2f6b570c5bdd746d05506ae1ef",
-        "message": "Refine mobile footer contact links and wordmark icon",
-        "date": "2026-12-25T08:41:16Z",
-        "url": "https://github.com/Oyebintan/GigglesKnit/commit/ea7fd0ed1ed27d2f6b570c5bdd746d05506ae1ef"
-      },
-      {
-        "repo": "GigglesKnit",
-        "sha": "11478e801e675cc3c63c298925eabc9f45174c90",
-        "message": "Add customer notes and continuous brand message strip",
-        "date": "2026-12-25T08:37:42Z",
-        "url": "https://github.com/Oyebintan/GigglesKnit/commit/11478e801e675cc3c63c298925eabc9f45174c90"
-      },
-      {
-        "repo": "GigglesKnit",
-        "sha": "642d8eba3bc355e44f489810368c5543ef430641",
-        "message": "Publish storefront changes to GitHub Pages on every push",
-        "date": "2026-12-25T08:32:15Z",
-        "url": "https://github.com/Oyebintan/GigglesKnit/commit/642d8eba3bc355e44f489810368c5543ef430641"
-      },
-      {
-        "repo": "GigglesKnit",
-        "sha": "6b0869f0d80e002a7d4d68211c00bfdd67784757",
-        "message": "Simplify footer and highlight contact details",
-        "date": "2026-12-25T08:21:02Z",
-        "url": "https://github.com/Oyebintan/GigglesKnit/commit/6b0869f0d80e002a7d4d68211c00bfdd67784757"
-      },
-      {
-        "repo": "GigglesKnit",
-        "sha": "040dcf8140aa5d031531c4889e1a3359bde19460",
-        "message": "Refine storefront and expand homepage shopping",
-        "date": "2026-12-25T08:18:46Z",
-        "url": "https://github.com/Oyebintan/GigglesKnit/commit/040dcf8140aa5d031531c4889e1a3359bde19460"
-      },
-      {
-        "repo": "GigglesKnit",
-        "sha": "2c69427268c8a2668181caa825093a2be93c75f1",
-        "message": "Refine storefront UI and ordering experience",
-        "date": "2026-12-25T07:33:09Z",
-        "url": "https://github.com/Oyebintan/GigglesKnit/commit/2c69427268c8a2668181caa825093a2be93c75f1"
-      },
-      {
-        "repo": "Forma",
-        "sha": "48dabd56345a3e0783f7ed683aa4393dd38ce410",
-        "message": "Add coordinated illustration sets, ComfyUI workflows and production vector exports",
-        "date": "2026-12-24T23:59:33Z",
-        "url": "https://github.com/Oyebintan/Forma/commit/48dabd56345a3e0783f7ed683aa4393dd38ce410"
       }
     ],
     "contributions": {
-      "2026-12-25": 11,
+      "2026-12-25": 20,
       "2026-12-24": 19,
       "2026-11-28": 5,
       "2026-11-27": 4,
